@@ -1,0 +1,179 @@
+.home-content {
+  --background: #f4f5f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center; 
+
+  /* Ionic way to add padding inside ion-content */
+  --padding-top: 2rem;
+  --padding-start: 1rem;
+  --padding-end: 1rem;
+
+    --background: #f4f5f8;
+  --padding-top: 72px; /* ✅ add enough padding to clear header height */
+  --padding-start: 1rem;
+  --padding-end: 1rem;
+  text-align: center;
+
+}
+
+.center-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* vertical center */
+  align-items: center;       /* horizontal center */
+  // min-height: 100%; /* subtract header height */
+  border: 1px solid transparent;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 1.5rem;
+}
+
+.headline {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #0d1b2a;
+  line-height: 1.3;
+}
+
+.email-input {
+  margin-bottom: 1rem;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+ion-input {
+  --padding-start: 12px;
+  --padding-end: 12px;
+}
+
+ion-button {
+  margin-top: 0.5rem;
+  max-width: 320px;
+  margin-left: 4px;
+  margin-right: 4px;
+
+
+}
+
+.subtext {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.75rem;
+}
+
+.social-login {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.icon {
+  width: 20px;
+  margin-right: 8px;
+}
+
+/* ✅ Responsive column styling */
+.left-col {
+  width: 100%;        /* full width on mobile */
+  max-width: 600px;   /* limit width on larger screens */
+  // min-width: 600px;
+  margin: 0 auto;     /* center horizontally */
+  border: 1px solid transparent; /* remove red border */
+  padding: 1rem;
+  text-align: center;
+}
+
+/* ✅ Tablet and desktop tweaks */
+@media (min-width: 768px) {
+  .home-content {
+    text-align: left;
+    --padding-top: 4rem;
+    --padding-start: 2rem;
+    --padding-end: 2rem;
+  }
+
+  .headline {
+    font-size: 2.4rem;
+  }
+
+  .social-login {
+    justify-content: flex-start;
+  }
+
+  .left-col {
+    width: 600px;   /* fixed width on larger screens */
+    border: none;
+  }
+}
+ .right-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+.signup-row {
+  margin-top: 1rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+}
+
+.email-input {
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin: auto;
+  padding: auto;
+}
+
+ion-input {
+  --padding-start: 12px;
+  --padding-end: 12px;
+  font-size: 1rem;
+}
+
+.signup-button-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto; 
+  padding: auto;
+}
+
+.signup-button {
+  font-weight: 400;
+  font-size: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 200px; 
+}
+
+/* Desktop tweak */
+@media (min-width: 768px) {
+  .signup-button-col {
+    justify-content: flex-start; /* ✅ aligns button to right of input */
+    margin-bottom: 0;
+  }
+
+  .signup-button {
+    width: auto;
+  }
+}
