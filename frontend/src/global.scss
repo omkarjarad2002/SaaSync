@@ -35,3 +35,19 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import "@ionic/angular/css/palettes/dark.system.css";
+
+
+/* Target the actual scroll container inside ion-content */
+ion-content {
+  --overflow: auto; /* keep scrolling */
+}
+
+/* Hide scrollbar visuals inside the shadow DOM */
+ion-content::part(scroll) {
+  -ms-overflow-style: none;  /* IE/Edge legacy */
+  scrollbar-width: none;     /* Firefox */
+}
+
+ion-content::part(scroll)::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}

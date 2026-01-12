@@ -20,7 +20,11 @@
 
               <!-- Sign Up Button -->
               <ion-col size="12" size-md="4" class="signup-button-col">
-                <ion-button color="primary" class="signup-button">
+                <ion-button
+                  color="primary"
+                  class="signup-button"
+                  (click)="openSignup()"
+                >
                   Sign up
                 </ion-button>
               </ion-col>
@@ -33,13 +37,16 @@
               <p>Or continue with</p>
               <ion-button fill="outline" color="medium">
                 <img
-                  src="assets/icon/home_page_software_img.png"
+                  src="../../../assets/icon/google_logo_img.png"
                   class="icon"
                 />
                 Google
               </ion-button>
               <ion-button fill="outline" color="medium">
-                <img src="assets/icon/home_page_note_img.png" class="icon" />
+                <img
+                  src="../../../assets/icon/microsoft_logo_img.png"
+                  class="icon"
+                />
                 Microsoft
               </ion-button>
             </div>
@@ -55,7 +62,7 @@
       </ion-grid>
     </div>
   </ion-content>
-  <ion-footer>
+  <!-- <ion-footer>
     <app-footer></app-footer>
-  </ion-footer>
+  </ion-footer> -->
 </ion-content>

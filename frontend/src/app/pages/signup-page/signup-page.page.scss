@@ -1,0 +1,43 @@
+.btn-redirect p{
+    cursor: pointer;
+    color: rgb(0, 119, 255);
+}
+
+.btn-redirect{
+    margin: auto;
+    padding: auto;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.animation-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+
+  img {
+    width: 180px;
+    height: auto;
+    animation: fadeInUp 0.8s ease-out;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+ion-header,
+ion-toolbar {
+  --background: transparent;
+  --box-shadow: none;
+  --border-width: 0;
+  box-shadow: none !important;
+  border: none !important;
+}

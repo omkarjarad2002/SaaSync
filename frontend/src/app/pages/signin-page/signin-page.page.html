@@ -1,0 +1,34 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="end">
+      <ion-button (click)="dismiss()">❌</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <form (ngSubmit)="onSubmit()" #signinForm="ngForm">
+    <!-- 👇 Animation image added here -->
+    <div class="animation-wrapper">
+      <img
+        src="../../../assets/icon/signin_page_animation_img.png"
+        alt="Signin Animation"
+      />
+    </div>
+    <ion-item>
+      <ion-label position="floating">Email</ion-label>
+      <ion-input type="email" name="email" ngModel required></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-label position="floating">Password</ion-label>
+      <ion-input type="password" name="password" ngModel required></ion-input>
+    </ion-item>
+    <ion-button expand="block" type="submit" [disabled]="signinForm.invalid"
+      >Sign In</ion-button
+    >
+
+    <div class="redirect btn-redirect">
+      <p (click)="goToSignup()" color="primary">New here? Create an Account.</p>
+    </div>
+  </form>
+</ion-content>

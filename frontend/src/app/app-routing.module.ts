@@ -14,6 +14,14 @@ const routes: Routes = [
   {
     path: 'app-footer',
     loadChildren: () => import('./pages/app-footer/app-footer.module').then( m => m.AppFooterPageModule)
+  },
+  {
+    path: 'app-signup-page',
+    loadChildren: () => import('./pages/signup-page/signup-page.module').then( m => m.SignupPageModule)
+  },
+  {
+    path: 'app-signin-page',
+    loadChildren: () => import('./pages/signin-page/signin-page.module').then( m => m.SigninPageModule)
   }
 ];
 @NgModule({
